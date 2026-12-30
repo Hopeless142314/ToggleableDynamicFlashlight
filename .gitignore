@@ -1,0 +1,17 @@
+*.asi
+*.obj
+*.exe
+*.dll
+*.pdb
+*.lib
+*.exp
+*.res
+*.log
+*.wav
+*.bc1
+*.mszip
+*.zip
+__pycache__/
+.vs/
+.vscode/
+Build/
