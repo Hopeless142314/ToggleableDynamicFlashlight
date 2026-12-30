@@ -2,6 +2,8 @@
 
 A 32-bit ASI plugin for **BioShock 2 Remastered, Steam Legacy build 27329463**.
 
+This is a **vibecode** project. GPT wrote the code through OpenAI Codex. I tested the mod in Rapture and used what I saw in-game to guide each revision.
+
 Press **H** to switch Delta's headlight on or off. The beam turns green near a Little Sister, red in a fight and amber when things quiet down. You can change the colors, choose a different key or turn the light off and let Rapture stay dark.
 
 ## Playing
